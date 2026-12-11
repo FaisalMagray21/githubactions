@@ -1,0 +1,9 @@
+name: Validate files
+on: push
+jobs:
+    validate file job:
+      runs-on:  Ubuntu-latest
+      steps:
+        - name: Get repo code
+          uses: actions/checkout@v4
+       
